@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ca85bea1fe868e5915efef99",
+  "owner": "kbxmsy",
+  "repo": "page-b422e7a0106855af6a9bab9b",
+  "title": "快云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "b422e7a0106855af6a9bab9b",
+      "a": "快云",
+      "b": "2027官方最新地址导航",
+      "entity": "快云",
+      "brand": "快云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3901f79b8f8ee268909063a3cb2eb3b8e4882726f64484d445ea929b04ce8d15",
+      "content": {
+        "primary_entity": "快云",
+        "keyword1": "快云",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，并参考对应订阅导入方式。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐即刻连接",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版、团队版三档套餐，分别适配轻量浏览、多设备流媒体与团队高带宽场景。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备并含 IPLC 专线；团队版每月 1000GB 流量、支持 20 台设备。按年付可节省两个月费用，客户端覆盖常见桌面与移动系统。",
+          "AI_FEATURES_INTRO": "从流量、设备数量与线路类型三个角度了解快云套餐差异。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备，适合日常网页与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、5 台设备，含 IPLC 专线与优先工单支持。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、20 台设备，支持企业定制路由与专属客户经理。",
+          "AI_FEATURE_TITLE_1": "轻量入门",
+          "AI_FEATURE_TITLE_2": "性能进阶",
+          "AI_FEATURE_TITLE_3": "团队协作",
+          "AI_GUIDE_INTRO": "先确定套餐，再核对设备数量，最后按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "快云是为需要稳定海外网络连接的用户提供的加速服务，按流量与设备数量划分基础版、旗舰版和团队版。用户可根据日常浏览、流媒体或团队协作场景选择对应套餐，并按客户端文档完成订阅配置。",
+          "AI_HERO_SUBTITLE": "快云海外加速套餐选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "按年付可节省两个月费用",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；按年付分别为 ¥150、¥350、¥850，可按设备数与流量选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先根据日常流量与同时在线设备数量，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "核对所选套餐支持的设备数量与线路类型，确认满足流媒体或游戏加速需求。",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅链接，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "快云加速套餐",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备，适合手机与电脑轻度使用；旗舰版每月 300GB、支持 5 台设备，并带 IPLC 专线优化，适合游戏和 4K 流媒体。",
+          "AI_FAQ_ANSWER_2": "可以。月付和年付都支持，年付相当于 10 个月价格，基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，长期使用选年付更划算。",
+          "AI_FAQ_ANSWER_3": "订阅链接可导入 Clash Verge、ClashX、Shadowrocket、Stash 等常见客户端，导入后选择节点即可。如遇配置问题可提交工单，旗舰版享有 7x24 优先支持。",
+          "AI_FAQ_ANSWER_4": "旗舰版及以上套餐包含游戏加速优化线路，对延迟和丢包有专门调优；基础版使用普通节点池，日常网页和视频够用，重度游戏建议直接选旗舰版。",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量、支持 20 台设备同时在线，并提供 VIP 专属高带宽节点与企业定制路由，适合工作室或小团队集中管理。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版主要差别在哪？",
+          "AI_FAQ_QUESTION_2": "支持月付和年付吗？",
+          "AI_FAQ_QUESTION_3": "订阅怎么导入客户端？",
+          "AI_FAQ_QUESTION_4": "玩游戏选哪个套餐更合适？",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "taomeme.cn",
+    "host": "taomeme.cn"
+  },
+  "file_hashes": {
+    "index.html": "cf1fb57253f615c570910412ab0880a8d2015362db81a5f4cab828094af20d34",
+    "sitemap.xml": "baeed7d8eeea0fc2f7eb467787933f04b0430bc6effa80b60a1643b44f2449ce",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "532fc177b74a35d2862dc152db7a0cdc40849cbd3bdc6404beea31ae55ca9e7f",
+    "robots.txt": "65986711f259625d1058345c0ed21c94a2cfe3f82e4e011c28c2e6445c092192",
+    "92599da8947f821263d0927d499b1f34.txt": "b56be385a8e0368c7a40cd7f29f365e556e76df16d0e9dcbd0c1324784b2c066"
+  },
+  "revision": "0447222374c2c4ec2e08738c833054b9e826664ca4be693d31f2c1b0fdbeafb8"
+}

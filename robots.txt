@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taomeme.cn/sitemap.xml
